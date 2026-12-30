@@ -1,5 +1,5 @@
 > [!NOTE]
-> **Origin:** copied from the first author's repository, [ZhuoRanRan/LMVQA](https://github.com/ZhuoRanRan/LMVQA), on December 28, 2026.
+> **Origin:** copied from the first author's repository, [ZhuoRanRan/LMVQA](https://github.com/ZhuoRanRan/LMVQA).
 >
 > **Paper:** Zhuoran Xu, Jia Li, Dayuan Tan, Mark Cole, Ish Ashraf, Sandeep Puri, Mehrdad Sabetzadeh, Shiva Nejati. "Question Answering for Diagram-Rich Technical Meeting Videos". IEEE International Conference on Software Maintenance and Evolution (ICSME 2026). Distinguished Paper Award.
 
